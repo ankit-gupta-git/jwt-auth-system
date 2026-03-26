@@ -1,6 +1,5 @@
 import app from "./src/app.js";
 import connectDB from "./src/config/database.js";
-import authRoutes from "./src/routes/authRoutes.js"; 
 
 const PORT = process.env.PORT || 8000;
 
